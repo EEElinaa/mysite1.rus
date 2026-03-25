@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Power Red",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "background",
+          "color": "#F9F9F9",
+          "name": "Background"
+        },
+        {
+          "slug": "primary",
+          "color": "#E53935",
+          "name": "Primary"
+        },
+        {
+          "slug": "heading",
+          "color": "#1E1E1E",
+          "name": "Heading"
+        },
+        {
+          "slug": "border-color",
+          "color": "#CCCCCC",
+          "name": "Border Color"
+        },
+        {
+          "slug": "body-text",
+          "color": "#4E4E4E",
+          "name": "Body Text"
+        },
+        {
+          "slug": "tertiary-text-color",
+          "color": "#292929",
+          "name": "Tertiary Text Color"
+        },
+        {
+          "slug": "tertiary-bg-color",
+          "color": "#F2F2F2",
+          "name": "Tertiary Bg Color"
+        },
+        {
+          "slug": "foreground",
+          "color": "#000000",
+          "name": "Foreground"
+        }
+      ]
+    }
+  }
+}

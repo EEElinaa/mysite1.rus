@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Blue",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+        {
+          "slug": "background",
+          "color": "#F1F4F8",
+          "name": "Background"
+        },
+        {
+          "slug": "primary",
+          "color": "#2979FF",
+          "name": "Primary"
+        },
+        {
+          "slug": "heading",
+          "color": "#1C1C1C",
+          "name": "Heading"
+        },
+        {
+          "slug": "border-color",
+          "color": "#D1D9E6",
+          "name": "Border Color"
+        },
+        {
+          "slug": "body-text",
+          "color": "#444D56",
+          "name": "Body Text"
+        },
+        {
+          "slug": "tertiary-text-color",
+          "color": "#2F2F2F",
+          "name": "Tertiary Text Color"
+        },
+        {
+          "slug": "tertiary-bg-color",
+          "color": "#EAF0F7",
+          "name": "Tertiary Bg Color"
+        },
+        {
+          "slug": "foreground",
+          "color": "#0E0E0E",
+          "name": "Foreground"
+        }
+      ]
+    }
+  }
+}
